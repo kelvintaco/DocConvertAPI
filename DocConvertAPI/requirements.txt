@@ -1,0 +1,5 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+python-multipart>=0.0.6
+mammoth>=1.6.0
+xhtml2pdf>=0.2.13
